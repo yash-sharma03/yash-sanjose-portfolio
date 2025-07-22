@@ -1,0 +1,70 @@
+import { Button } from "@/components/ui/button";
+import { ArrowDown, Mail, MapPin } from "lucide-react";
+
+const Hero = () => {
+  const scrollToProjects = () => {
+    document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  return (
+    <section className="min-h-screen flex items-center justify-center bg-gradient-subtle relative overflow-hidden">
+      {/* Background decoration */}
+      <div className="absolute inset-0 opacity-5">
+        <div className="absolute top-20 left-20 w-72 h-72 bg-electric-blue rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 right-20 w-96 h-96 bg-navy rounded-full blur-3xl"></div>
+      </div>
+      
+      <div className="container mx-auto px-6 relative z-10">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="animate-fade-in">
+            <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-primary bg-clip-text text-transparent">
+              Yash Sharma
+            </h1>
+            <div className="flex items-center justify-center gap-2 mb-8">
+              <MapPin className="w-5 h-5 text-slate" />
+              <span className="text-slate font-medium">San Jose, California</span>
+            </div>
+          </div>
+          
+          <div className="animate-slide-in">
+            <h2 className="text-2xl md:text-3xl text-slate mb-8 font-light">
+              Data Analyst & Aspiring AI Product Manager
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-12 leading-relaxed">
+              Recent Santa Clara University graduate with a degree in Management Information Systems. 
+              I blend product thinking, data science, and AI to solve real-world problems across 
+              public and private sectors—from automating city grant systems to optimizing delivery operations.
+            </p>
+          </div>
+          
+          <div className="animate-scale-in flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <Button 
+              size="lg" 
+              className="bg-gradient-primary hover:opacity-90 transition-all duration-300 shadow-elegant hover:shadow-lg transform hover:-translate-y-1"
+              onClick={scrollToProjects}
+            >
+              View My Work
+              <ArrowDown className="ml-2 w-4 h-4" />
+            </Button>
+            <Button 
+              variant="outline" 
+              size="lg"
+              className="border-2 border-electric-blue text-electric-blue hover:bg-electric-blue hover:text-white transition-all duration-300"
+              onClick={() => window.open('mailto:yash.sanjose@gmail.com')}
+            >
+              <Mail className="mr-2 w-4 h-4" />
+              Get In Touch
+            </Button>
+          </div>
+        </div>
+      </div>
+      
+      {/* Scroll indicator */}
+      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <ArrowDown className="w-6 h-6 text-slate" />
+      </div>
+    </section>
+  );
+};
+
+export default Hero;
