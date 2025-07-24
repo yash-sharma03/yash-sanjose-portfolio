@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import { ArrowDown, Mail, MapPin } from "lucide-react";
 
 const Hero = () => {
@@ -17,6 +18,16 @@ const Hero = () => {
       <div className="container mx-auto px-6 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <div className="animate-fade-in">
+            <div className="mb-8 flex justify-center">
+              <Avatar className="w-32 h-32 ring-4 ring-electric-blue/20 shadow-elegant">
+                <AvatarImage 
+                  src="/lovable-uploads/40a11c51-285c-4d5e-860d-bade01841d4d.png" 
+                  alt="Yash Sharma" 
+                  className="object-cover"
+                />
+                <AvatarFallback className="text-2xl font-bold bg-gradient-primary text-white">YS</AvatarFallback>
+              </Avatar>
+            </div>
             <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-primary bg-clip-text text-transparent">
               Yash Sharma
             </h1>
