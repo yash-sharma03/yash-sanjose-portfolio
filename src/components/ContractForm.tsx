@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { useToast } from "@/hooks/use-toast";
-import { Send, Loader2 } from "lucide-react";
+import { Send, Loader2, Mail, Phone, Linkedin, MapPin, Clock } from "lucide-react";
 import emailjs from '@emailjs/browser';
 
 // EmailJS Configuration
@@ -61,7 +61,7 @@ const ContractForm = () => {
 
       toast({
         title: "Message sent successfully!",
-        description: "Thank you for your interest. I'll get back to you soon.",
+        description: "Thank you for your message. I'll get back to you soon.",
       });
 
       // Reset form
@@ -87,36 +87,98 @@ const ContractForm = () => {
   return (
     <section className="py-20 bg-background">
       <div className="container mx-auto px-6">
-        <div className="max-w-2xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl md:text-5xl font-bold mb-6 text-primary">
-              Contact Me
-            </h2>
-            <p className="text-lg text-muted-foreground">
-              Have a question or want to work together? Send me a message and I'll get back to you soon.
-            </p>
-          </div>
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-6xl font-bold mb-6 text-primary">
+            Let's Create Something Amazing!
+          </h2>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            Have a project in mind? Let's discuss how we can work together to bring your ideas to life.
+          </p>
+        </div>
 
-          <Card className="shadow-elegant border-0">
-            <CardHeader>
-              <CardTitle className="text-2xl text-primary">Send Message</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div className="grid md:grid-cols-2 gap-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12 items-start">
+            {/* Contact Information - Left Side */}
+            <div className="space-y-8">
+              <div>
+                <h3 className="text-3xl font-bold mb-8 text-primary">Get in Touch</h3>
+                
+                <div className="space-y-6">
+                  <div className="flex items-center space-x-4">
+                    <div className="p-3 bg-gradient-primary rounded-lg">
+                      <Mail className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <p className="text-sm text-muted-foreground">Email</p>
+                      <p className="text-lg font-medium text-primary">yash.sanjose@gmail.com</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center space-x-4">
+                    <div className="p-3 bg-gradient-primary rounded-lg">
+                      <Phone className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <p className="text-sm text-muted-foreground">Phone</p>
+                      <p className="text-lg font-medium text-primary">408-708-8562</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center space-x-4">
+                    <div className="p-3 bg-gradient-primary rounded-lg">
+                      <Linkedin className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <p className="text-sm text-muted-foreground">LinkedIn</p>
+                      <p className="text-lg font-medium text-primary">Yash Sharma</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center space-x-4">
+                    <div className="p-3 bg-gradient-primary rounded-lg">
+                      <MapPin className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <p className="text-sm text-muted-foreground">Location</p>
+                      <p className="text-lg font-medium text-primary">San Jose, CA</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center space-x-4">
+                    <div className="p-3 bg-gradient-primary rounded-lg">
+                      <Clock className="w-6 h-6 text-white" />
+                    </div>
+                    <div>
+                      <p className="text-sm text-muted-foreground">Working Hours</p>
+                      <p className="text-lg font-medium text-primary">Mon - Fri, 9:00 - 17:00</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Contact Form - Right Side */}
+            <Card className="shadow-elegant border-0">
+              <CardHeader>
+                <CardTitle className="text-3xl text-primary">Send a Message</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <form onSubmit={handleSubmit} className="space-y-6">
                   <div className="space-y-2">
-                    <Label htmlFor="name">Name *</Label>
+                    <Label htmlFor="name" className="text-base">Name</Label>
                     <Input
                       id="name"
                       name="name"
                       value={formData.name}
                       onChange={handleInputChange}
                       required
-                      placeholder="Your name"
+                      className="h-12"
+                      placeholder=""
                     />
                   </div>
+
                   <div className="space-y-2">
-                    <Label htmlFor="email">Email *</Label>
+                    <Label htmlFor="email" className="text-base">Email</Label>
                     <Input
                       id="email"
                       name="email"
@@ -124,57 +186,57 @@ const ContractForm = () => {
                       value={formData.email}
                       onChange={handleInputChange}
                       required
-                      placeholder="your.email@example.com"
+                      className="h-12"
+                      placeholder=""
                     />
                   </div>
-                </div>
 
-                <div className="space-y-2">
-                  <Label htmlFor="subject">Subject *</Label>
-                  <Input
-                    id="subject"
-                    name="subject"
-                    value={formData.subject}
-                    onChange={handleInputChange}
-                    required
-                    placeholder="What is this regarding?"
-                  />
-                </div>
+                  <div className="space-y-2">
+                    <Label htmlFor="subject" className="text-base">Subject</Label>
+                    <Input
+                      id="subject"
+                      name="subject"
+                      value={formData.subject}
+                      onChange={handleInputChange}
+                      required
+                      className="h-12"
+                      placeholder=""
+                    />
+                  </div>
 
-                <div className="space-y-2">
-                  <Label htmlFor="message">Message *</Label>
-                  <Textarea
-                    id="message"
-                    name="message"
-                    value={formData.message}
-                    onChange={handleInputChange}
-                    required
-                    rows={5}
-                    placeholder="Your message..."
-                  />
-                </div>
+                  <div className="space-y-2">
+                    <Label htmlFor="message" className="text-base">Message</Label>
+                    <Textarea
+                      id="message"
+                      name="message"
+                      value={formData.message}
+                      onChange={handleInputChange}
+                      required
+                      rows={6}
+                      className="resize-none"
+                      placeholder=""
+                    />
+                  </div>
 
-                <Button 
-                  type="submit" 
-                  size="lg" 
-                  className="w-full bg-gradient-primary hover:opacity-90 transition-all duration-300 shadow-elegant"
-                  disabled={isSubmitting}
-                >
-                  {isSubmitting ? (
-                    <>
-                      <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                      Sending...
-                    </>
-                  ) : (
-                    <>
-                      <Send className="mr-2 h-4 w-4" />
-                      Send Message
-                    </>
-                  )}
-                </Button>
-              </form>
-            </CardContent>
-          </Card>
+                  <Button 
+                    type="submit" 
+                    size="lg" 
+                    className="w-full h-14 bg-gradient-primary hover:opacity-90 transition-all duration-300 shadow-elegant text-lg"
+                    disabled={isSubmitting}
+                  >
+                    {isSubmitting ? (
+                      <>
+                        <Loader2 className="mr-2 h-5 w-5 animate-spin" />
+                        Sending...
+                      </>
+                    ) : (
+                      "Send Message"
+                    )}
+                  </Button>
+                </form>
+              </CardContent>
+            </Card>
+          </div>
         </div>
       </div>
     </section>
