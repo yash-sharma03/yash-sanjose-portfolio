@@ -5,6 +5,7 @@ import Experience from "@/components/Experience";
 import Services from "@/components/Services";
 import Blog from "@/components/Blog";
 import Contact from "@/components/Contact";
+import ContractForm from "@/components/ContractForm";
 import Footer from "@/components/Footer";
 
 const Index = () => {
@@ -29,6 +30,9 @@ const Index = () => {
         </section>
         <section id="contact">
           <Contact />
+        </section>
+        <section id="contract">
+          <ContractForm />
         </section>
       </main>
       <Footer />
