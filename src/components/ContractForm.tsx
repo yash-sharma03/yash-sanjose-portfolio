@@ -16,10 +16,7 @@ const EMAILJS_TEMPLATE_ID = "template_funm01z";
 interface FormData {
   name: string;
   email: string;
-  company: string;
-  project_type: string;
-  budget: string;
-  timeline: string;
+  subject: string;
   message: string;
 }
 
@@ -27,10 +24,7 @@ const ContractForm = () => {
   const [formData, setFormData] = useState<FormData>({
     name: "",
     email: "",
-    company: "",
-    project_type: "",
-    budget: "",
-    timeline: "",
+    subject: "",
     message: ""
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -59,10 +53,7 @@ const ContractForm = () => {
         {
           from_name: formData.name,
           from_email: formData.email,
-          company: formData.company,
-          project_type: formData.project_type,
-          budget: formData.budget,
-          timeline: formData.timeline,
+          subject: formData.subject,
           message: formData.message,
           to_email: "yash.sanjose@gmail.com"
         }
@@ -77,10 +68,7 @@ const ContractForm = () => {
       setFormData({
         name: "",
         email: "",
-        company: "",
-        project_type: "",
-        budget: "",
-        timeline: "",
+        subject: "",
         message: ""
       });
 
@@ -102,34 +90,33 @@ const ContractForm = () => {
         <div className="max-w-2xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-primary">
-              Start Your Project
+              Contact Me
             </h2>
             <p className="text-lg text-muted-foreground">
-              Ready to discuss your data science or automation project? Fill out the form below 
-              and I'll get back to you within 24 hours.
+              Have a question or want to work together? Send me a message and I'll get back to you soon.
             </p>
           </div>
 
           <Card className="shadow-elegant border-0">
             <CardHeader>
-              <CardTitle className="text-2xl text-primary">Project Inquiry</CardTitle>
+              <CardTitle className="text-2xl text-primary">Send Message</CardTitle>
             </CardHeader>
             <CardContent>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="grid md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <Label htmlFor="name">Full Name *</Label>
+                    <Label htmlFor="name">Name *</Label>
                     <Input
                       id="name"
                       name="name"
                       value={formData.name}
                       onChange={handleInputChange}
                       required
-                      placeholder="Your full name"
+                      placeholder="Your name"
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="email">Email Address *</Label>
+                    <Label htmlFor="email">Email *</Label>
                     <Input
                       id="email"
                       name="email"
@@ -137,59 +124,25 @@ const ContractForm = () => {
                       value={formData.email}
                       onChange={handleInputChange}
                       required
-                      placeholder="your.email@company.com"
+                      placeholder="your.email@example.com"
                     />
                   </div>
                 </div>
 
                 <div className="space-y-2">
-                  <Label htmlFor="company">Company/Organization</Label>
+                  <Label htmlFor="subject">Subject *</Label>
                   <Input
-                    id="company"
-                    name="company"
-                    value={formData.company}
+                    id="subject"
+                    name="subject"
+                    value={formData.subject}
                     onChange={handleInputChange}
-                    placeholder="Your company name"
-                  />
-                </div>
-
-                <div className="grid md:grid-cols-2 gap-6">
-                  <div className="space-y-2">
-                    <Label htmlFor="project_type">Project Type *</Label>
-                    <Input
-                      id="project_type"
-                      name="project_type"
-                      value={formData.project_type}
-                      onChange={handleInputChange}
-                      required
-                      placeholder="e.g., Data Analysis, Automation, AI Consulting"
-                    />
-                  </div>
-                  <div className="space-y-2">
-                    <Label htmlFor="budget">Budget Range</Label>
-                    <Input
-                      id="budget"
-                      name="budget"
-                      value={formData.budget}
-                      onChange={handleInputChange}
-                      placeholder="e.g., $5,000 - $10,000"
-                    />
-                  </div>
-                </div>
-
-                <div className="space-y-2">
-                  <Label htmlFor="timeline">Preferred Timeline</Label>
-                  <Input
-                    id="timeline"
-                    name="timeline"
-                    value={formData.timeline}
-                    onChange={handleInputChange}
-                    placeholder="e.g., 2-3 months, ASAP, Flexible"
+                    required
+                    placeholder="What is this regarding?"
                   />
                 </div>
 
                 <div className="space-y-2">
-                  <Label htmlFor="message">Project Description *</Label>
+                  <Label htmlFor="message">Message *</Label>
                   <Textarea
                     id="message"
                     name="message"
@@ -197,7 +150,7 @@ const ContractForm = () => {
                     onChange={handleInputChange}
                     required
                     rows={5}
-                    placeholder="Please describe your project, goals, and any specific requirements..."
+                    placeholder="Your message..."
                   />
                 </div>
 
@@ -215,7 +168,7 @@ const ContractForm = () => {
                   ) : (
                     <>
                       <Send className="mr-2 h-4 w-4" />
-                      Send Project Inquiry
+                      Send Message
                     </>
                   )}
                 </Button>
