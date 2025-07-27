@@ -38,9 +38,6 @@ const Hero = () => {
           </div>
           
           <div className="animate-slide-in">
-            <h2 className="text-2xl md:text-3xl text-slate mb-8 font-light">
-              Data Analyst & Aspiring AI Product Manager
-            </h2>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-12 leading-relaxed">
               Recent Santa Clara University graduate with a degree in Management Information Systems. 
               I blend product thinking, data science, and AI to solve real-world problems across 
@@ -56,6 +53,14 @@ const Hero = () => {
             >
               View My Work
               <ArrowDown className="ml-2 w-4 h-4" />
+            </Button>
+            <Button 
+              variant="outline" 
+              size="lg"
+              className="border-2 border-electric-blue text-electric-blue hover:bg-electric-blue hover:text-white transition-all duration-300"
+              onClick={() => window.open('/lovable-uploads/7aa6299f-651f-4d7c-be2f-11b5913b5d4a.png', '_blank')}
+            >
+              View Resume
             </Button>
             <Button 
               variant="outline" 

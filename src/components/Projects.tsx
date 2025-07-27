@@ -10,7 +10,8 @@ const projects = [
     description: "Clustered 6K+ job postings into role-based and geographic insights, revealing skill trends and market patterns using advanced machine learning techniques.",
     tools: ["K-Means", "Agglomerative Clustering", "TF-IDF", "t-SNE", "Plotly"],
     icon: TrendingUp,
-    highlights: ["6,000+ job postings analyzed", "Role-based clustering", "Geographic insights", "Skill trend visualization"]
+    highlights: ["6,000+ job postings analyzed", "Role-based clustering", "Geographic insights", "Skill trend visualization"],
+    githubUrl: "https://github.com/yash-sharma03/Exploring-Data-Careers-Through-Clustering-Algorithms"
   },
   {
     title: "Car Accident Severity Prediction",
@@ -18,7 +19,8 @@ const projects = [
     description: "Trained predictive models on 7.7M traffic records to identify accident severity patterns, revealing critical urban rush hour risk factors.",
     tools: ["SMOTE", "XGBoost", "SVM", "Neural Networks"],
     icon: GitBranch,
-    highlights: ["7.7M records processed", "Multiple ML algorithms", "Urban risk analysis", "Rush hour insights"]
+    highlights: ["7.7M records processed", "Multiple ML algorithms", "Urban risk analysis", "Rush hour insights"],
+    githubUrl: "https://github.com/yash-sharma03/CarAccidentSeverityPrediction"
   },
   {
     title: "Homelessness Trends Analysis",
@@ -26,7 +28,8 @@ const projects = [
     description: "Comprehensive study analyzing the impacts of COVID relief programs and income disparity on California homelessness trends using regression models.",
     tools: ["Regression Models", "Public Datasets", "Statistical Analysis"],
     icon: Users,
-    highlights: ["3-year trend analysis", "COVID impact study", "Income disparity research", "California focus"]
+    highlights: ["3-year trend analysis", "COVID impact study", "Income disparity research", "California focus"],
+    githubUrl: "https://github.com/yash-sharma03/COVID19-impact-on-homelessness"
   },
   {
     title: "SCU Alumni Database Redesign",
@@ -103,6 +106,20 @@ const Projects = () => {
                       ))}
                     </div>
                   </div>
+                  
+                  {project.githubUrl && (
+                    <div className="pt-4 border-t border-border">
+                      <Button 
+                        variant="outline" 
+                        size="sm"
+                        className="w-full bg-muted/50 hover:bg-electric-blue/10 hover:border-electric-blue/30 transition-colors"
+                        onClick={() => window.open(project.githubUrl, '_blank')}
+                      >
+                        <ExternalLink className="mr-2 w-4 h-4" />
+                        View on GitHub
+                      </Button>
+                    </div>
+                  )}
                 </div>
               </CardContent>
             </Card>
