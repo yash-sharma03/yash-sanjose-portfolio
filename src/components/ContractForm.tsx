@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
+import emailjs from '@emailjs/browser';
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -61,28 +62,36 @@ export const ContractForm = () => {
     setIsSubmitting(true);
     
     try {
-      // Using Formspree for email handling
-      const response = await fetch("https://formspree.io/f/xdkoygpo", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          subject: `New Contract Request: ${data.projectTitle}`,
-          ...data,
-          submittedAt: new Date().toISOString(),
-        }),
-      });
+      // Using EmailJS for email handling
+      const templateParams = {
+        subject: `New Contract Request: ${data.projectTitle}`,
+        client_name: data.clientName,
+        client_email: data.clientEmail,
+        client_phone: data.clientPhone,
+        company_name: data.companyName,
+        project_title: data.projectTitle,
+        project_description: data.projectDescription,
+        project_type: data.projectType,
+        budget: data.budget,
+        timeline: data.timeline,
+        start_date: data.startDate,
+        specific_requirements: data.specificRequirements,
+        additional_notes: data.additionalNotes || 'None',
+        submitted_at: new Date().toLocaleString(),
+      };
 
-      if (response.ok) {
-        toast({
-          title: "Contract Request Submitted!",
-          description: "Thank you for your interest. I'll review your request and get back to you within 24 hours.",
-        });
-        form.reset();
-      } else {
-        throw new Error("Failed to submit form");
-      }
+      await emailjs.send(
+        'YOUR_SERVICE_ID', // Replace with your EmailJS service ID
+        'YOUR_TEMPLATE_ID', // Replace with your EmailJS template ID
+        templateParams,
+        'YOUR_PUBLIC_KEY' // Replace with your EmailJS public key
+      );
+
+      toast({
+        title: "Contract Request Submitted!",
+        description: "Thank you for your interest. I'll review your request and get back to you within 24 hours.",
+      });
+      form.reset();
     } catch (error) {
       toast({
         title: "Submission Failed",
