@@ -4,6 +4,19 @@ import { Building2, Calendar, MapPin } from "lucide-react";
 
 const experiences = [
   {
+    company: "PwC",
+    role: "Digital Assurance & Transparency Associate",
+    period: "Jun 2025 – Present",
+    location: "San Jose, CA",
+    description: "Driving digital assurance initiatives for enterprise clients",
+    achievements: [
+      "Developed Power BI Dashboard to dynamically summarize six data sources and 1,000+ hours of project progress for one of the largest teams in the country",
+      "Tested over 100 key controls and reports through statistical sampling and code review (SQL, Python, Bash, ABAP, Perl) to reduce financial misrepresentation risk",
+      "Conducted face-to-face meetings with SMEs at Fortune 500 companies to identify and evaluate IT infrastructure risks"
+    ],
+    type: "Consulting"
+  },
+  {
     company: "City of San Jose",
     role: "Data & Info Systems Intern",
     period: "Aug 2024 – Jun 2025",
