@@ -56,7 +56,7 @@ const Hero = () => {
               variant="outline" 
               size="lg"
               className="border-2 border-electric-blue text-electric-blue hover:bg-electric-blue hover:text-white transition-all duration-300"
-              onClick={() => window.open('/lovable-uploads/7aa6299f-651f-4d7c-be2f-11b5913b5d4a.png', '_blank')}
+              onClick={() => window.open('/lovable-uploads/Yash-Sharma-Resume.pdf', '_blank')}
             >
               View Resume
             </Button>
