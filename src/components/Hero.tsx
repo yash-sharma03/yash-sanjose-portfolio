@@ -39,7 +39,7 @@ const Hero = () => {
           
           <div className="animate-slide-in">
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-12 leading-relaxed">
-              I bring experience across both the public and private sectors, working at the intersection of data, technology, and operations to drive meaningful impact. I'm especially interested in AI, nonprofit innovation, and emerging technologies, and I'm always looking for opportunities to collaborate and build solutions that create real-world value.
+              I work at the intersection of data, technology, and operations—across both public and private sectors. Passionate about AI, nonprofit innovation, and emerging tech, I love collaborating on solutions that create real-world impact.
             </p>
           </div>
           
