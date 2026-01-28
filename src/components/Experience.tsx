@@ -68,9 +68,6 @@ const Experience = () => {
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-primary">
             Professional Experience
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Building expertise across public sector, consulting, and operations
-          </p>
         </div>
         
         <div className="max-w-4xl mx-auto space-y-8">
