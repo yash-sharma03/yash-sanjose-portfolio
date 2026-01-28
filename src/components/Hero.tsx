@@ -21,7 +21,7 @@ const Hero = () => {
             <div className="mb-8 flex justify-center">
               <Avatar className="w-32 h-32 ring-4 ring-electric-blue/20 shadow-elegant">
                 <AvatarImage 
-                  src="/lovable-uploads/profile-headshot.jpg" 
+                  src="/lovable-uploads/profile-headshot.jpg?v=2"
                   alt="Yash Sharma" 
                   className="object-cover"
                 />
