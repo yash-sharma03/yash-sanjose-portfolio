@@ -76,7 +76,7 @@ const Experience = () => {
         <div className="max-w-4xl mx-auto space-y-8">
           {experiences.map((exp, index) => (
             <Card 
-              key={exp.company}
+              key={`${exp.company}-${exp.period}`}
               className="group hover:shadow-elegant transition-all duration-300 border-0 shadow-card animate-fade-in"
               style={{ animationDelay: `${index * 200}ms` }}
             >
