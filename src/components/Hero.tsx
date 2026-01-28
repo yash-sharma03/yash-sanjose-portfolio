@@ -39,9 +39,7 @@ const Hero = () => {
           
           <div className="animate-slide-in">
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-12 leading-relaxed">
-              Recent Santa Clara University graduate with a degree in Management Information Systems. 
-              I blend product thinking, data science, and AI to solve real-world problems across 
-              public and private sectors—from automating city grant systems to optimizing delivery operations.
+              I bring experience across both the public and private sectors, working at the intersection of data, technology, and operations to drive meaningful impact. I'm especially interested in AI, nonprofit innovation, and emerging technologies, and I'm always looking for opportunities to collaborate and build solutions that create real-world value.
             </p>
           </div>
           
