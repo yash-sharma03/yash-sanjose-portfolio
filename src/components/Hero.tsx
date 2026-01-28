@@ -37,11 +37,6 @@ const Hero = () => {
             </div>
           </div>
           
-          <div className="animate-slide-in">
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-12 leading-relaxed">
-              I work at the intersection of data, technology, and operations—across both public and private sectors. Passionate about AI, nonprofit innovation, and emerging tech, I love collaborating on solutions that create real-world impact.
-            </p>
-          </div>
           
           <div className="animate-scale-in flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Button 
