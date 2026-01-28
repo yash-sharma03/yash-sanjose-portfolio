@@ -31,20 +31,6 @@ const experiences = [
     type: "Public Sector"
   },
   {
-    company: "PwC",
-    role: "Digital Assurance & Transparency Intern",
-    period: "Jun 2024 – Aug 2024",
-    location: "San Francisco, CA",
-    description: "Providing audit assurance for enterprise technology systems",
-    achievements: [
-      "Tested IT General and Automated Controls for Fortune 500 clients",
-      "Analyzed SQL queries and ERP systems for public companies",
-      "Provided internal audit recommendations for process improvements",
-      "Supported digital transformation audit engagements"
-    ],
-    type: "Consulting"
-  },
-  {
     company: "FedEx Ground",
     role: "Business Operations Associate",
     period: "Aug 2021 – Dec 2023",
