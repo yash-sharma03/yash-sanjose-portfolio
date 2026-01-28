@@ -69,7 +69,7 @@ const Experience = () => {
             Professional Experience
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Building expertise across public sector, consulting, and operations
+            I bring experience across both the public and private sectors, working at the intersection of data, technology, and operations to drive meaningful impact. I'm especially interested in AI, nonprofit innovation, and emerging technologies, and I'm always looking for opportunities to collaborate and build solutions that create real-world value.
           </p>
         </div>
         
