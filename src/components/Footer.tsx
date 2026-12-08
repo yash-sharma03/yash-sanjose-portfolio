@@ -12,7 +12,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left">
             <h3 className="text-xl font-semibold mb-2">Yash Sharma</h3>
-            <p className="text-white/80">Data Analyst & Aspiring AI Product Manager</p>
+            <p className="text-white/80">Professional Portfolio</p>
             <p className="text-white/60 text-sm mt-1">San Jose, California</p>
           </div>
           
