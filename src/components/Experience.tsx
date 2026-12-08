@@ -4,6 +4,20 @@ import { Building2, Calendar, MapPin } from "lucide-react";
 
 const experiences = [
   {
+    company: "ArcVision",
+    role: "Head of Growth",
+    period: "2026 – Present",
+    location: "San Jose, CA",
+    description: "Leading growth for an AI basketball training app on the App Store",
+    achievements: [
+      "Drove 600 downloads and 350 followers within two weeks of App Store launch through organic TikTok and Instagram content",
+      "Wrote 334 coaching scripts across six AI coach personas powering real time, play by play coaching in Premium",
+      "Designed the Free and Premium pricing model ($10/month or $60/year) and built the Premium scouting report",
+      "Positioned ArcVision as the first 1v1 basketball training app tracked from a single phone camera"
+    ],
+    type: "Startup"
+  },
+  {
     company: "PwC",
     role: "Digital Assurance & Transparency Associate",
     period: "Jun 2025 – Present",
